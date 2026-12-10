@@ -23,6 +23,7 @@ Estudiante de **Ingeniería de Sistemas** con enfoque en programación en Python
 
 ---
 
-### 📂 Proyectos Destacados
-* **Análisis de Ventas Retail (Online Retail Sales Analysis):** Limpieza de datos, manejo de valores atípicos (IQR), ingeniería de características y reducción de dimensionalidad (PCA) con Python y Pandas.
-* **Análisis y Clasificación de Datos de Obesidad:** Creación de indicadores (BMI), codificación de variables categóricas y extracción de componentes principales (PCA) conservando >90% de la varianza.
+### 📚 Áreas de Enfoque y Formación
+* **Ciencia de Datos:** Limpieza, transformación y preparación de datos, detección de valores atípicos, ingeniería de características y reducción de dimensionalidad.
+* **Desarrollo y Automatización:** Construcción de scripts en Python y manipulación estructurada de conjuntos de datos.
+* **Próximos pasos:** Desarrollo de proyectos prácticos aplicados y ampliación de portafolio en análisis de datos.
