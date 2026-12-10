@@ -18,7 +18,7 @@ Estudiante de **Ingeniería de Sistemas** con enfoque en programación en Python
 | :--- | :--- | :--- | :--- |
 | **Python for Data Science** | Fractal Analytics / Coursera | Diciembre 2026 | [Ver Certificado Oficial](https://coursera.org) \| [Ver Archivo](./Certificado_Python_Data_Science.pdf.pdf) |
 | **Crash Course on Python** | Google / Coursera | Octubre 2026 | [Ver Certificado Oficial](https://coursera.org) \| [Ver Archivo](Certificado_Crash_Course_Python_Google.pdf.pdf) |
-| **Introduction to Modern AI** | Cisco Networking Academy | Julio 2026 | [Ver Archivo](./Introduction_to_Modern_AI_certificate_jhosep-perdomo-correounivalle-edu-co.pdf) *(Incluye insignia Credly y QR)* |
+| **Introduction to Modern AI** | Cisco Networking Academy | Julio 2026 | [Ver Archivo](./Introduction_to_Modern_AI_certificate_leoperdomo1214-gmail-com_cc10ec73-bc38-4be7-a2ce-f100d772c67a.pdf) *(Incluye insignia Credly y QR)* |
 
 ---
 
