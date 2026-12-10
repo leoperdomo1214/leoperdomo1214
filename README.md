@@ -1,16 +1,27 @@
-## Hi there 👋
+# ¡Hola! Soy Jhosep Leonardo Perdomo Bolaños 👋
 
-<!--
-**leoperdomo1214/leoperdomo1214** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **Ingeniería de Sistemas** con enfoque en programación en Python, análisis de datos e inteligencia artificial aplicada.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Habilidades Técnicas
+* **Lenguajes:** Python (estructuras de datos, POO, automatización)
+* **Análisis y Ciencia de Datos:** Pandas, NumPy, Scikit-Learn (PCA, Preprocesamiento, Escalado), Matplotlib, Seaborn
+* **Inteligencia Artificial:** Fundamentos de Machine Learning, LLMs, Prompt Engineering y flujos multimodales
+* **Herramientas:** Jupyter Notebook, VS Code, Git y GitHub
+
+---
+
+### 🎓 Certificaciones
+
+| Curso | Institución | Fecha | Verificación |
+| :--- | :--- | :--- | :--- |
+| **Python for Data Science** | Fractal Analytics / Coursera | Diciembre 2026 | [Ver Certificado Oficial](https://coursera.org) \| [Ver Archivo](./Certificado_Python_Data_Science.pdf) |
+| **Crash Course on Python** | Google / Coursera | Octubre 2026 | [Ver Certificado Oficial](https://coursera.org) \| [Ver Archivo](./Certificado_Crash_Course_Python_Google.pdf) |
+| **Introduction to Modern AI** | Cisco Networking Academy | Julio 2026 | [Ver Archivo](./Introduction_to_Modern_AI_certificate_jhosep-perdomo-correounivalle-edu-co.pdf) *(Incluye insignia Credly y QR)* |
+
+---
+
+### 📂 Proyectos Destacados
+* **Análisis de Ventas Retail (Online Retail Sales Analysis):** Limpieza de datos, manejo de valores atípicos (IQR), ingeniería de características y reducción de dimensionalidad (PCA) con Python y Pandas.
+* **Análisis y Clasificación de Datos de Obesidad:** Creación de indicadores (BMI), codificación de variables categóricas y extracción de componentes principales (PCA) conservando >90% de la varianza.
