@@ -17,7 +17,7 @@ Estudiante de **Ingeniería de Sistemas** con enfoque en programación en Python
 | Curso | Institución | Fecha | Verificación |
 | :--- | :--- | :--- | :--- |
 | **Python for Data Science** | Fractal Analytics / Coursera | Diciembre 2026 | [Ver Certificado Oficial](https://coursera.org) \| [Ver Archivo](./Certificado_Python_Data_Science.pdf) |
-| **Crash Course on Python** | Google / Coursera | Octubre 2026 | [Ver Certificado Oficial](https://coursera.org) \| [Ver Archivo](./Certificado_Crash_Course_Python_Google.pdf) |
+| **Crash Course on Python** | Google / Coursera | Octubre 2026 | [Ver Certificado Oficial](https://coursera.org) \| [Ver Archivo](Certificado_Crash_Course_Python_Google.pdf.pdf) |
 | **Introduction to Modern AI** | Cisco Networking Academy | Julio 2026 | [Ver Archivo](./Introduction_to_Modern_AI_certificate_jhosep-perdomo-correounivalle-edu-co.pdf) *(Incluye insignia Credly y QR)* |
 
 ---
